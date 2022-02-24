@@ -1,11 +1,5 @@
 This guide will help you go through the process of setting up a Discord bot that runs Hermes, from the ground up. The only prerrequisites needed are a Discord account and instant invite creation privileges on the server you want to use Hermes.
 
-## Table of contents
- 1. [Creating a bot](#create)
-   1.1. [Deleting a bot](#delete)
- 2. [Making the bot join a server](#join)
- 3. [Installing Hermes](#install)
-
 ## Creating a bot <a name=create></a>
 
 These are the steps needed to create a Discord bot user and properly configure it to be able of running Hermes.
