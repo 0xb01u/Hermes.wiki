@@ -1,22 +1,5 @@
 This page includes some instructions for using Hermes' different features, with the intention of being as concise and simple as possible. For detailed features, see [[the features page|Features-for-students]].
 
-## Table of contents
- 1. [Sending programs to Tablón](#sending)
- 2. [Using commands](#commands)
- 3. [Using teams](#team)
-   3.1. [Creating a team](#create)
-   3.2. [Joining a team](#join)
-   3.3. [Accepting a team membership request](#accept)
-   3.4. [Rejecting a team membership request](#reject)
-   3.5. [Leaving a team before it's full](#leave)
-   3.6. [Setting the team's password](#pass)
-   3.7. [Team conformation overview](#team_overview)
- 4. [Setting default arguments](#default)
-   4.1. [Setting your default team and password](#default_server)
-   4.2. [Setting your default queue](#default_queue)
-   4.3. [Default default arguments](#default_default)
-   4.4. [Default arguments review](#config)
-
 ## Sending programs to Tablón <a name=sending></a>
 
 To send a program to Tablón, just send the source code for the program to the bot **via Direct Message**, specifying in the same message the request arguments: team, password, queue, and program arguments, using the format:
@@ -67,7 +50,7 @@ And when using the commands **on the bot's Direct Message channel**, it will be:
 
 ### Creating a team <a name=create></a>
 
-To create a new team in the server, you can use [[the command `team`|Features-for-students#team]]:
+To create a new team in the server, you can use [[the command "team"|Features-for-students#team]]:
 ```
 !team join
 ```
@@ -119,7 +102,7 @@ The regular team-conformation cycle, from its creation to its completeness, woul
 
 **Direct message only.**
 
-To set default request arguments, you can use [[the command `set`|Features-for-students#set]]. You can set your default `server` (team and password all at once) and your default `queue`.
+To set default request arguments, you can use [[the command "set"|Features-for-students#set]]. You can set your default `server` (team and password all at once) and your default `queue`.
 
 ### Setting your default team and password <a name=default_server></a>
 
@@ -144,7 +127,7 @@ The bot will automatically set your default server to one of the Discord servers
 
 **Direct message only.**
 
-You can view your current default request arguments using [[the command `config`|Features-for-students#config]]. Just send:
+You can view your current default request arguments using [[the command "config"|Features-for-students#config]]. Just send:
 
 ```
 !config
