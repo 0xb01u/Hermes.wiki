@@ -1,7 +1,6 @@
-## Table of contents
- 1. [Leaderboards](#leaderboards)
-   1.1. [Updating the leaderboards' contents](#refresh)
- 2. [Notifications on leaderboard position changes](#notifications)
+This page explains everything relative to Discord visualizations of Tablón's leaderboards.
+
+## Leaderboard visualizations
 
 Admins can create visualizations for Tablón leaderboards hosted on the web, in a dedicated channel (specified as the environment variable `LB_CHANNEL`). These visualizations will show the positions, teams, and the desired fields (one or more) of the leaderboard columns, in 3 columns: one column for the positions, one column for the team names and IDs, and one column for all the desired fields, due to Discord limitations. The syntax to create leaderboard visualizations is:
 ```
