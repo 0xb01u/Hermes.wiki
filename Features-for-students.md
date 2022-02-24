@@ -1,16 +1,5 @@
 This page contains a list with the entirety of Hermes' currently supported features for students, as well as a moderately-in-depth explanation for all of them.
 
-## Table of contents
- 1. [Sending programs to a queue](#sending)
-   1.1. [Default arguments](#default)
-   1.2. [Resend last arguments](#last)
- 2. [Commands](#commands)
-   2.1. [set](#set)
-   2.2. [config](#config)
-   2.3. [alias](#alias)
-   2.4. [team](#team)
-
-
 ## Sending programs to a queue <a name=sending></a>
 
 To send a program to a Tablón queue, is as easy as sending the source code to the bot, via its Direct Message channel. This is, send the source code directly to the bot as a Discord user, not to any server the bot might be in. The body of the message with the source code attached must contain the request arguments. The request arguments to specify are:
