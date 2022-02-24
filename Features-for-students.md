@@ -148,4 +148,4 @@ Teams can be renamed using `rename`:
 !team rename newCoolName
 ```
 
-The name of the team will only be used on [Leaderboard visualziations](#leaderboards), and has only aesthetic effects. Team IDs will still be usable to identify and manage teams. Team IDs are immutable.
+The name of the team will only be used on [Leaderboard visualziations](#Leaderboard-visualizations), and has only aesthetic effects. Team IDs will still be usable to identify and manage teams. Team IDs are immutable.
